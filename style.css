@@ -1,47 +1,52 @@
-body{
-    background-color: #f5d8c1;
-    color: rgb(255, 248, 243);
-    font-family: 'Times New Roman', Times, serif;
+body {
+    background: linear-gradient(rgba(92, 63, 107, 0.9), rgba(92, 63, 107, 0.9)), url('assets/fundo.jpg');
+    background-size: cover;
+    color: #f5f5f5;
+    font-family: 'Poppins', sans-serif;
 }
 
-img{
+.fotos img {
     width: 480px;
-    height:400px;
+    height: 400px;
     border-radius: 50px;
+    padding: 20px;
 }
 
-#escudo{
+#Escudo {
     width: 70px;
     height: 70px;
 }
 
 #navbar {
-    background-color: #dfa97e;
-    color: rgb(255, 242, 234);
-
+    border-radius: 20px;
+    border: solid 5px #8fd19e;
+    background-image: url(assets/fundo.jpg);
+    color: #f5f5f5;
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding: 20px;
     font-family: 'Times New Roman', Times, serif;
 }
 
-.fotos{
-    background-color: #dfa97e;
-    color: aliceblue;
-    border: 4px solid rgb(255, 242, 223);
+.fotos {
+    background-image: url(assets/fundo.jpg);
+    background-size: cover;
+    color: #f5f5f5;
+    border: solid 5px #8fd19e;
     box-sizing: border-box;
     text-align: center;
+    padding: 20px;
+    height: auto;
 }
 
 #gif-flutuante {
-    position: fixed;      
-    bottom: 20px;        
-    right: 20px;          
-    width: 120px;        
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 200px;
     height: auto;
-    z-index: 1000;        
+    z-index: 1000;
 }
 
 .outros-us {
@@ -54,11 +59,79 @@ img{
 .shipp {
     text-align: center;
     width: 200px;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 20px;
+    transition: 0.3s;
 }
 
 .shipp img {
     width: 100%;
-    height: 200px; 
-    object-fit: cover; 
-    border-radius: 10px; 
+    height: 200px;
+    object-fit: cover;
+    border-radius: 30px;
 }
+
+main {
+    padding: 30px;
+}
+
+h1,
+h2 {
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+#links li {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#links li:hover {
+    color: #8fd19e;
+}
+
+.fotos img {
+    width: 30%;
+    height: auto;
+}
+
+.shipp:hover {
+    transform: translateY(-5px);
+}
+
+.fotos,
+#navbar {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+ssss
+.botao-container {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.botao-amor {
+    background: linear-gradient(45deg, #8fd19e, #5a3f6b);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.botao-amor:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
